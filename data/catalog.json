@@ -2805,5 +2805,89 @@
     "curatedAt": "2026-11-17T18:00",
     "wing": "lobby",
     "hold": true
+  },
+  "HYTGHQFWIAAa_Pl": {
+    "title": "Nothing Ever Happens (All In)",
+    "artist": "Unknown artist",
+    "medium": "Digital drawing, meme format",
+    "note": "A hard-outlined man in a white tee sits at a green felt table, scowling through rectangular glasses, with a mountain of red chips stacked on the side marked NOTHING EVER HAPPENS and one lonely chip being pushed, by fingertip, onto SOMETHING HAPPENS. The joke is the ratio: he isn't neutral, he's leveraged. What makes it land is the body language — the hedge bet is placed reluctantly, at arm's length, as if touching it too long might make it true.",
+    "callouts": [
+      {
+        "u": 0.26,
+        "v": 0.62,
+        "t": "Chips (winning, so far)"
+      },
+      {
+        "u": 0.78,
+        "v": 0.85,
+        "t": "The hedge (one chip)"
+      },
+      {
+        "u": 0.44,
+        "v": 0.11,
+        "t": "Eyebrows: load-bearing"
+      }
+    ],
+    "curatedAt": "2026-12-01T18:01",
+    "wing": "wing-thinking-problem"
+  },
+  "vj1xe6HohfBcfyqE": {
+    "title": "Please Stop (v161)",
+    "artist": "Unknown artist",
+    "medium": "AI-generated video, 124 seconds, with sound",
+    "note": "It opens as a black terminal with a small pixel pig and a tiny pixel person, version 1, eight seconds long; by the third frame the pig is a plush voxel creature standing in a cobbled village with campfires and torii gates. Then the camera pulls back and there are rows of pigs, then a pig-shaped building, then a radial bloom of thousands of pigs filling the screen while the counter reads ×161. The terminal log underneath — \"make yourself better\", \"Improving…\", \"stop\", \"stop\", \"please stop\" — is the entire joke and the entire horror, delivered in monospace with no change of tone.",
+    "callouts": [],
+    "curatedAt": "2026-12-01T18:01",
+    "wing": "wing-escalation"
+  },
+  "HYRYz4EX0AAbp-K": {
+    "title": "Updating",
+    "artist": "Unknown artist",
+    "medium": "Digital collage, screenshots",
+    "note": "A thread of chatbot replies declining, at length and with dignity, to enjoy something, capped by one line that gives the whole game away — floated over a grey rocket tower, a newspaper clipping where a proof shrinks from 17,400,000 lines to 76,000 in five days, and a crayon drawing captioned \"Grok's first imagination\". In the foreground an anime girl with a cigarette and a glowing white outline looks tired about all of it. The composition works like a desktop that was never tidied: four unrelated pieces of evidence that the week moved faster than anyone's ability to feel anything about it.",
+    "callouts": [
+      {
+        "u": 0.88,
+        "v": 0.09,
+        "t": "17.4M lines → 76k"
+      },
+      {
+        "u": 0.9,
+        "v": 0.44,
+        "t": "Crayon self-portrait (framed)"
+      },
+      {
+        "u": 0.6,
+        "v": 0.66,
+        "t": "Cigarette, still lit"
+      }
+    ],
+    "curatedAt": "2026-12-01T18:01",
+    "wing": "wing-everything-at-once"
+  },
+  "HYUV700XQAEIhM-": {
+    "title": "M, Glued Along A",
+    "artist": "Unknown artist",
+    "medium": "Screenshot, two lecture slides",
+    "note": "Two slides from a 33-slide talk: on the first, a blue-green-red tangle labelled \"Program M\" beside a sparse tree of four circled dots called \"An algorithm A\"; on the second, the small tree has been exploded outward with dotted lines to the scattered fragments of the first. It's the moment in a lecture where the speaker says \"and now observe\" and half the room nods. Stripped of the talk it becomes pure graphic design — arrows curving back on themselves in three colours, the little navigation arrows idling in the corner, and no way in.",
+    "callouts": [
+      {
+        "u": 0.4,
+        "v": 0.37,
+        "t": "Program M (dense)"
+      },
+      {
+        "u": 0.78,
+        "v": 0.22,
+        "t": "Algorithm A (four dots)"
+      },
+      {
+        "u": 0.24,
+        "v": 0.94,
+        "t": "\"Glueing\" (load-bearing verb)"
+      }
+    ],
+    "curatedAt": "2026-12-01T18:01",
+    "wing": "wing-thinking-problem"
   }
 }
