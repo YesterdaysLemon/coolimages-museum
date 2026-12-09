@@ -2889,5 +2889,35 @@
     ],
     "curatedAt": "2026-12-01T18:01",
     "wing": "wing-thinking-problem"
+  },
+  "HY8svH_WUAExblg": {
+    "title": "Low-Poly Special Message",
+    "artist": "Unknown artist",
+    "medium": "3D render in PlayStation-era style",
+    "note": "A grinning schoolgirl leans into the camera in a classroom rendered with about forty polygons and a sunset texture that has given up on gradients, delivering an unambiguous hand gesture. The joke is in the craft: the flat-shaded chunk of a hand, the visible seams in the cheek, the affine-warped blackboard all say 1998, while the character is from a show two decades later. The plaster bust on the table watches from the corner like it has seen this before.",
+    "callouts": [
+      {
+        "u": 0.36,
+        "v": 0.11,
+        "t": "Hair clips (two polygons)"
+      },
+      {
+        "u": 0.36,
+        "v": 0.45,
+        "t": "The message itself"
+      },
+      {
+        "u": 0.55,
+        "v": 0.33,
+        "t": "Fang, fully modelled"
+      },
+      {
+        "u": 0.93,
+        "v": 0.25,
+        "t": "Bust (no comment)"
+      }
+    ],
+    "curatedAt": "2026-12-09T18:00",
+    "wing": "wing-aero-afterlife"
   }
 }
